@@ -60,6 +60,24 @@ Search continuously for a query:
 python3 -m src.main "site:linkedin.com/in marketing manager london" --num 10 --output results.csv
 ```
 
+### Batch Processing (CSV)
+
+Process a CSV file of websites to find their LinkedIn profiles (or any other query):
+
+1. **Prepare CSV**: Ensure your input CSV has a column named `website`.
+2. **Configure Script**: Edit `batch_process.py` to point to your input CSV path.
+3. **Run**:
+
+```bash
+python3 batch_process.py
+```
+
+The script will:
+
+- Clean the domain (strip protocol/path).
+- Search for "{domain} LinkedIn".
+- Save results to `batch_results_linkedin.json`.
+
 ### Python API
 
 ```python
